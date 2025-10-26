@@ -1,0 +1,15 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-predictorapp-dev-e6d38-authRole",
+      "UnauthRoleArn": "arn:aws:iam::554095889481:role/amplify-predictorapp-dev-e6d38-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::554095889481:role/amplify-predictorapp-dev-e6d38-authRole",
+      "Region": "eu-north-1",
+      "DeploymentBucketName": "amplify-predictorapp-dev-e6d38-deployment",
+      "UnauthRoleName": "amplify-predictorapp-dev-e6d38-unauthRole",
+      "StackName": "amplify-predictorapp-dev-e6d38",
+      "StackId": "arn:aws:cloudformation:eu-north-1:554095889481:stack/amplify-predictorapp-dev-e6d38/d4d00da0-b2a8-11f0-a27f-0e9eda0b98b1",
+      "AmplifyAppId": "d30pkmn6vvotc8"
+    }
+  }
+}
